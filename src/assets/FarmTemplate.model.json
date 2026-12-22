@@ -1,0 +1,580 @@
+{
+  "className": "Model",
+  "properties": {
+    "WorldPivot": {
+      "CFrame": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "orientation": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "children": [
+    {
+      "name": "Ground",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "Size": [
+          28,
+          1,
+          18
+        ],
+        "CFrame": {
+          "CFrame": {
+            "position": [
+              0,
+              0.5,
+              0
+            ],
+            "orientation": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        "Color": [
+          0.3843137254901961,
+          0.5882352941176471,
+          0.27450980392156865
+        ],
+        "TopSurface": {
+          "Enum": 0
+        },
+        "BottomSurface": {
+          "Enum": 0
+        }
+      }
+    },
+    {
+      "name": "Plots",
+      "className": "Folder",
+      "children": [
+        {
+          "name": "Plot1",
+          "className": "Part",
+          "properties": {
+            "Anchored": true,
+            "Size": [
+              5,
+              0.6,
+              5
+            ],
+            "CFrame": {
+              "CFrame": {
+                "position": [
+                  -9,
+                  1.3,
+                  -3.5
+                ],
+                "orientation": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "Color": [
+              0.43137254901960786,
+              0.2823529411764706,
+              0.1568627450980392
+            ],
+            "TopSurface": {
+              "Enum": 0
+            },
+            "BottomSurface": {
+              "Enum": 0
+            }
+          }
+        },
+        {
+          "name": "Plot2",
+          "className": "Part",
+          "properties": {
+            "Anchored": true,
+            "Size": [
+              5,
+              0.6,
+              5
+            ],
+            "CFrame": {
+              "CFrame": {
+                "position": [
+                  -3,
+                  1.3,
+                  -3.5
+                ],
+                "orientation": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "Color": [
+              0.43137254901960786,
+              0.2823529411764706,
+              0.1568627450980392
+            ],
+            "TopSurface": {
+              "Enum": 0
+            },
+            "BottomSurface": {
+              "Enum": 0
+            }
+          }
+        },
+        {
+          "name": "Plot3",
+          "className": "Part",
+          "properties": {
+            "Anchored": true,
+            "Size": [
+              5,
+              0.6,
+              5
+            ],
+            "CFrame": {
+              "CFrame": {
+                "position": [
+                  3,
+                  1.3,
+                  -3.5
+                ],
+                "orientation": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "Color": [
+              0.43137254901960786,
+              0.2823529411764706,
+              0.1568627450980392
+            ],
+            "TopSurface": {
+              "Enum": 0
+            },
+            "BottomSurface": {
+              "Enum": 0
+            }
+          }
+        },
+        {
+          "name": "Plot4",
+          "className": "Part",
+          "properties": {
+            "Anchored": true,
+            "Size": [
+              5,
+              0.6,
+              5
+            ],
+            "CFrame": {
+              "CFrame": {
+                "position": [
+                  9,
+                  1.3,
+                  -3.5
+                ],
+                "orientation": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "Color": [
+              0.43137254901960786,
+              0.2823529411764706,
+              0.1568627450980392
+            ],
+            "TopSurface": {
+              "Enum": 0
+            },
+            "BottomSurface": {
+              "Enum": 0
+            }
+          }
+        },
+        {
+          "name": "Plot5",
+          "className": "Part",
+          "properties": {
+            "Anchored": true,
+            "Size": [
+              5,
+              0.6,
+              5
+            ],
+            "CFrame": {
+              "CFrame": {
+                "position": [
+                  -9,
+                  1.3,
+                  3.5
+                ],
+                "orientation": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "Color": [
+              0.43137254901960786,
+              0.2823529411764706,
+              0.1568627450980392
+            ],
+            "TopSurface": {
+              "Enum": 0
+            },
+            "BottomSurface": {
+              "Enum": 0
+            }
+          }
+        },
+        {
+          "name": "Plot6",
+          "className": "Part",
+          "properties": {
+            "Anchored": true,
+            "Size": [
+              5,
+              0.6,
+              5
+            ],
+            "CFrame": {
+              "CFrame": {
+                "position": [
+                  -3,
+                  1.3,
+                  3.5
+                ],
+                "orientation": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "Color": [
+              0.43137254901960786,
+              0.2823529411764706,
+              0.1568627450980392
+            ],
+            "TopSurface": {
+              "Enum": 0
+            },
+            "BottomSurface": {
+              "Enum": 0
+            }
+          }
+        },
+        {
+          "name": "Plot7",
+          "className": "Part",
+          "properties": {
+            "Anchored": true,
+            "Size": [
+              5,
+              0.6,
+              5
+            ],
+            "CFrame": {
+              "CFrame": {
+                "position": [
+                  3,
+                  1.3,
+                  3.5
+                ],
+                "orientation": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "Color": [
+              0.43137254901960786,
+              0.2823529411764706,
+              0.1568627450980392
+            ],
+            "TopSurface": {
+              "Enum": 0
+            },
+            "BottomSurface": {
+              "Enum": 0
+            }
+          }
+        },
+        {
+          "name": "Plot8",
+          "className": "Part",
+          "properties": {
+            "Anchored": true,
+            "Size": [
+              5,
+              0.6,
+              5
+            ],
+            "CFrame": {
+              "CFrame": {
+                "position": [
+                  9,
+                  1.3,
+                  3.5
+                ],
+                "orientation": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "Color": [
+              0.43137254901960786,
+              0.2823529411764706,
+              0.1568627450980392
+            ],
+            "TopSurface": {
+              "Enum": 0
+            },
+            "BottomSurface": {
+              "Enum": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "SpawnPoint",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "Size": [
+          4,
+          0.2,
+          4
+        ],
+        "CFrame": {
+          "CFrame": {
+            "position": [
+              0,
+              1.1,
+              7.5
+            ],
+            "orientation": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        "Color": [
+          0.3843137254901961,
+          0.5882352941176471,
+          0.27450980392156865
+        ],
+        "TopSurface": {
+          "Enum": 0
+        },
+        "BottomSurface": {
+          "Enum": 0
+        },
+        "Transparency": 1,
+        "CanCollide": false
+      }
+    },
+    {
+      "name": "Papan",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "Size": [
+          6,
+          3,
+          0.4
+        ],
+        "CFrame": {
+          "CFrame": {
+            "position": [
+              8,
+              2.5,
+              8.5
+            ],
+            "orientation": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        "Color": [
+          0.5882352941176471,
+          0.4117647058823529,
+          0.23529411764705882
+        ],
+        "TopSurface": {
+          "Enum": 0
+        },
+        "BottomSurface": {
+          "Enum": 0
+        }
+      }
+    }
+  ]
+}
