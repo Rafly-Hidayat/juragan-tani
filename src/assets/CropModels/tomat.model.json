@@ -1,0 +1,140 @@
+{
+  "className": "Model",
+  "properties": {
+    "WorldPivot": {
+      "CFrame": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "orientation": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "children": [
+    {
+      "name": "Batang",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "Size": [
+          0.3,
+          1.6,
+          0.3
+        ],
+        "CFrame": {
+          "CFrame": {
+            "position": [
+              0,
+              0.8,
+              0
+            ],
+            "orientation": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        "Color": [
+          0.27450980392156865,
+          0.5882352941176471,
+          0.23529411764705882
+        ],
+        "TopSurface": {
+          "Enum": 0
+        },
+        "BottomSurface": {
+          "Enum": 0
+        },
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false
+      }
+    },
+    {
+      "name": "Buah",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "Size": [
+          1.1,
+          1.1,
+          1.1
+        ],
+        "CFrame": {
+          "CFrame": {
+            "position": [
+              0,
+              2,
+              0
+            ],
+            "orientation": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        "Color": [
+          0.8627450980392157,
+          0.1568627450980392,
+          0.1568627450980392
+        ],
+        "TopSurface": {
+          "Enum": 0
+        },
+        "BottomSurface": {
+          "Enum": 0
+        },
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "Shape": {
+          "Enum": 0
+        }
+      }
+    }
+  ]
+}

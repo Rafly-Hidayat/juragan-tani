@@ -1,0 +1,48 @@
+{
+  "name": "juragan-tani",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$ignoreUnknownInstances": true,
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "Remotes": {
+        "$className": "Folder",
+        "SelectSeed": { "$className": "RemoteEvent" },
+        "BuySeed": { "$className": "RemoteEvent" },
+        "SellCrop": { "$className": "RemoteEvent" },
+        "BuyPlot": { "$className": "RemoteEvent" },
+        "UpdateUI": { "$className": "RemoteEvent" }
+      }
+    },
+    "ServerScriptService": {
+      "$ignoreUnknownInstances": true,
+      "Main": {
+        "$path": "src/server/Main.server.luau"
+      },
+      "Services": {
+        "$path": "src/server/Services"
+      },
+      "Packages": {
+        "$path": "Packages"
+      }
+    },
+    "ServerStorage": {
+      "$ignoreUnknownInstances": true,
+      "FarmTemplate": {
+        "$path": "src/assets/FarmTemplate.model.json"
+      },
+      "CropModels": {
+        "$path": "src/assets/CropModels"
+      }
+    },
+    "Workspace": {
+      "$ignoreUnknownInstances": true,
+      "PlayerFarms": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true
+      }
+    }
+  }
+}
